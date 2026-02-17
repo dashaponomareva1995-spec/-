@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Тренажёр: вставь буквы</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="title">Тренажёр</div>
+        <div class="sub" id="levelLine">Уровень —</div>
+      </div>
+
+      <div class="pill" id="modeLine">Режим: тренировка</div>
+
+      <button class="btn" id="resetBtn" type="button">Сброс</button>
+    </header>
+
+    <section class="panel" id="mainPanel">
+      <div class="prompt" id="prompt">Вставь пропущенные буквы</div>
+
+      <div class="word" id="wordArea"></div>
+
+      <div class="controls">
+        <button class="btn primary" id="checkBtn" type="button">Проверить</button>
+        <button class="btn" id="skipBtn" type="button" title="Пропустить слово (пойдёт в ошибки)">Пропустить</button>
+      </div>
+
+      <div class="feedback" id="feedback"></div>
+      <div class="progress" id="progressLine"></div>
+    </section>
+
+    <section class="panel hidden" id="errorsPanel">
+      <div class="errorsTitle">Работа над ошибками</div>
+      <div class="errorsText">Исправь слова, где были ошибки:</div>
+      <ul class="errorsList" id="errorsList"></ul>
+      <button class="btn primary" id="errorsStartBtn" type="button">Начать</button>
+    </section>
+
+    <footer class="hint">
+      Enter — проверить · ESC — сбросить ввод в текущем слове
+    </footer>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
